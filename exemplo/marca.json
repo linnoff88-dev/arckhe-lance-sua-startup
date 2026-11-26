@@ -1,6 +1,6 @@
 {
   "nome": "Agente Blindado",
-  "url": "https://inematds.github.io/agente-blindado/guia/",
+  "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
   "email_cadastro": "lancamento@exemplo.com",
   "email_contato": "contato@exemplo.com",
   "tagline": "5 travas contra injeçêo de prompt no seu agente",
@@ -21,8 +21,8 @@
   "preco": "gratis",
   "preco_detalhe": "100% grátis, código aberto",
   "data_lancamento": "2026-11-07",
-  "fundador_nome": "INEMA",
-  "fundador_link": "https://inema.club",
+  "fundador_nome": "ARCKHÉ",
+  "fundador_link": "https://ARCKHÉ AI",
   "pais": "Brasil",
   "ano_fundacao": "2026",
   "idioma": "pt",
@@ -35,7 +35,7 @@
   "redes": {
     "x": "",
     "linkedin": "",
-    "github": "https://github.com/inematds/agente-blindado",
+    "github": "https://github.com/linnoff88-dev/agente-blindado",
     "instagram": ""
   },
   "numeros": [

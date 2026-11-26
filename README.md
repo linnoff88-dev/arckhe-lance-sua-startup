@@ -6,7 +6,7 @@
 </div>
 
 
-[![Lance sua Startup](guia/assets/banner.jpg)](https://inematds.github.io/lance-sua-startup/guia/)
+[![Lance sua Startup](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -20,7 +20,7 @@ Code com a extensêÂ£o do Chrome e um e-mail sêÂ³ para os cadastros.
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo + tabela com filtros): **https://inematds.github.io/lance-sua-startup/guia/**
+Guia completo (landing + passo a passo + tabela com filtros): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ## O que tem no kit
 
@@ -30,7 +30,7 @@ Guia completo (landing + passo a passo + tabela com filtros): **https://inematds
 | `lancar.py` | `lista` (filtros), `checa` (ficha), `plano` (4 grupos + rastreador), `marca`, `status`, `confere` |
 | `agente/PROMPT-LANCAMENTO.md` | o prompt para colar no agente: entrevista ê¢â â ficha ê¢â â plano ê¢â â envio, com 2 portêÂµes de aprovaêÂ§êÂ£o |
 | `marca/marca.modelo.json` | modelo da ficha da marca (textos, logo, nêÂºmeros com fonte, orêÂ§amento, aceita selo) |
-| `exemplo/` | ficha pronta de um projeto real do INEMA, para testar o plano antes de preencher a sua |
+| `exemplo/` | ficha pronta de um projeto real do ARCKHÉ, para testar o plano antes de preencher a sua |
 | `scripts/junta_sites.py` | junta a pesquisa em `sites/` e atualiza a tabela dos guias |
 
 **ForêÂ§a** êÂ© uma estimativa (alta, mêÂ©dia, baixa) pelo tamanho e reputaêÂ§êÂ£o do site, nêÂ£o um nêÂºmero oficial de autoridade.
@@ -51,7 +51,7 @@ Com orêÂ§amento 0 e sem selo (a ficha de exemplo), o plano hoje fica: **A =
 
 | # | Passo | Comando | Quem |
 |---|---|---|---|
-| 1 | Baixar o kit | `git clone https://github.com/inematds/lance-sua-startup && cd lance-sua-startup` | ê°Å¸Â§Â  vocêÂª |
+| 1 | Baixar o kit | `git clone https://github.com/linnoff88-dev/lance-sua-startup && cd lance-sua-startup` | ê°Å¸Â§Â  vocêÂª |
 | 2 | Ver os sites e filtros | `python3 lancar.py lista --agente --gratis` | ê¢Å¡â¢ê¯Â¸Â script |
 | 3 | Testar com o exemplo | `python3 lancar.py plano --marca exemplo/marca.json --saida exemplo/trabalho` | ê¢Å¡â¢ê¯Â¸Â script |
 | 4 | Preparar e-mail de cadastro, logo e capturas em `marca/` (ex.: `marca/logo-512.png`, `marca/captura-1.png`) | ê¢â¬â | ê°Å¸Â§Â  vocêÂª |
@@ -82,7 +82,7 @@ python3 scripts/junta_sites.py
 
 ## LicenêÂ§a
 
-MIT. Feito pelo [INEMA.CLUB](https://inema.club).
+MIT. Feito pelo [ARCKHÉ AI](https://ARCKHÉ AI).
 
 ---
 
