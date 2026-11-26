@@ -6,10 +6,10 @@
     "categoria": "diretorio-saas",
     "forca": "media",
     "custo": "gratis-com-opcao-paga",
-    "custo_obs": "grátis com revisão em ~4 semanas; Instant Launch US$ 39 (uma vez) ou Featured US$ 99/mês (US$ 49/semana)",
+    "custo_obs": "grátis com revisêo em ~4 semanas; Instant Launch US$ 39 (uma vez) ou Featured US$ 99/mês (US$ 49/semana)",
     "selo": true,
     "precisa_de_voce": false,
-    "precisa_de_voce_obs": "formulário + colar o selo no rodapé/home; a revisão é da equipe, não pede presença do dono",
+    "precisa_de_voce_obs": "formulário + colar o selo no rodapé/home; a revisêo é da equipe, nêo pede presença do dono",
     "link_dofollow": true,
     "obs": "link dofollow só com o selo verificado (ou 50 upvotes); se o selo sumir volta a nofollow; envio é curado e pode ser recusado. Home launchllama.co é a newsletter (beehiiv); o diretório fica em tools.launchllama.co",
     "conferido_em": "2026-11-07"
@@ -24,7 +24,7 @@
     "custo_obs": "grátis; Premium US$ 39 (sempre dofollow, destaque no resumo de segunda e post de blog com 4+ links)",
     "selo": false,
     "precisa_de_voce": false,
-    "precisa_de_voce_obs": "lançamento semanal tipo Product Hunt, mas o cadastro é só formulário com conta; votos ajudam mas não são obrigatórios",
+    "precisa_de_voce_obs": "lançamento semanal tipo Product Hunt, mas o cadastro é só formulário com conta; votos ajudam mas nêo sêo obrigatórios",
     "link_dofollow": true,
     "obs": "no grátis o link da página do produto fica dofollow enquanto o selo estiver no seu site; também tem lista de 1.018+ diretórios útil pro kit (selo é opcional: só serve pra liberar o dofollow)",
     "conferido_em": "2026-11-07"
@@ -39,7 +39,7 @@
     "custo_obs": "conferir — página bloqueou acesso (403); fontes de terceiros citam US$ 99 (US$ 29 para GPT) e nenhuma via grátis",
     "selo": null,
     "precisa_de_voce": false,
-    "precisa_de_voce_obs": "formulário com pagamento; pede cartão do dono, mas não engajamento nem verificação pessoal (conferir)",
+    "precisa_de_voce_obs": "formulário com pagamento; pede cartêo do dono, mas nêo engajamento nem verificaçêo pessoal (conferir)",
     "link_dofollow": null,
     "obs": "terceiros dizem que o link é dofollow e a listagem sai em ~48 h; confirmar preço na página antes de pagar",
     "conferido_em": "nao-conferido"
@@ -54,9 +54,9 @@
     "custo_obs": "conferir — formulário de 5 passos tem etapa 'Upgrades'; terceiros dizem envio grátis com upgrades a partir de £99 (pular fila / dofollow)",
     "selo": null,
     "precisa_de_voce": true,
-    "precisa_de_voce_obs": "um dos 5 passos é 'About you' (dados do fundador) e outro 'Revenue'; toda listagem é aprovada à mão",
+    "precisa_de_voce_obs": "um dos 5 passos é 'About you' (dados do fundador) e outro 'Revenue'; toda listagem é aprovada à mêo",
     "link_dofollow": null,
-    "obs": "a página promete backlink do-follow, mas terceiros dizem que o dofollow é pago; formulário lê os dados a partir da URL; populares vão pra home e newsletter (25 mil+)",
+    "obs": "a página promete backlink do-follow, mas terceiros dizem que o dofollow é pago; formulário lê os dados a partir da URL; populares vêo pra home e newsletter (25 mil+)",
     "conferido_em": "2026-11-07"
   },
   {
@@ -81,12 +81,12 @@
     "categoria": "diretorio-ia",
     "forca": "alta",
     "custo": "gratis",
-    "custo_obs": "grátis; não há opção paga de listagem na página (só patrocínio da newsletter)",
+    "custo_obs": "grátis; nêo há opçêo paga de listagem na página (só patrocínio da newsletter)",
     "selo": false,
     "precisa_de_voce": false,
-    "precisa_de_voce_obs": "formulário simples (nome, URL, descrição curta, categoria); curadoria manual do Matt Wolfe",
+    "precisa_de_voce_obs": "formulário simples (nome, URL, descriçêo curta, categoria); curadoria manual do Matt Wolfe",
     "link_dofollow": null,
-    "obs": "envio não garante entrada e normalmente não há resposta; recusam newsletters, agregadores, bots de Discord/Telegram e sites com cara de golpe",
+    "obs": "envio nêo garante entrada e normalmente nêo há resposta; recusam newsletters, agregadores, bots de Discord/Telegram e sites com cara de golpe",
     "conferido_em": "2026-11-07"
   },
   {
@@ -96,12 +96,12 @@
     "categoria": "lancamento",
     "forca": "media",
     "custo": "gratis-com-opcao-paga",
-    "custo_obs": "grátis com espera mínima de 30 dias; Pro US$ 49 (espera de 2 semanas); Premium US$ 99 (data escolhida, a partir de amanhã)",
+    "custo_obs": "grátis com espera mínima de 30 dias; Pro US$ 49 (espera de 2 semanas); Premium US$ 99 (data escolhida, a partir de amanhê)",
     "selo": false,
     "precisa_de_voce": false,
     "precisa_de_voce_obs": "formulário; o dia de destaque na home é automático, sem exigência de engajamento",
     "link_dofollow": true,
-    "obs": "plano grátis inclui link dofollow, 1 dia na home e tweet; menção na newsletter não garantida; a lista do plano grátis não pede selo",
+    "obs": "plano grátis inclui link dofollow, 1 dia na home e tweet; mençêo na newsletter nêo garantida; a lista do plano grátis nêo pede selo",
     "conferido_em": "2026-11-07"
   },
   {
@@ -114,9 +114,9 @@
     "custo_obs": "sem plano grátis desde 06/11/2026; Basic listing US$ 19,99 com link dofollow",
     "selo": null,
     "precisa_de_voce": false,
-    "precisa_de_voce_obs": "formulário + pagamento; revisão à mão, no ar em até 24 h",
+    "precisa_de_voce_obs": "formulário + pagamento; revisêo à mêo, no ar em até 24 h",
     "link_dofollow": true,
-    "obs": "não há listagem grátis, então selo não se aplica; lançamentos grátis agendados antes de 06/11/2026 foram mantidos",
+    "obs": "nêo há listagem grátis, entêo selo nêo se aplica; lançamentos grátis agendados antes de 06/11/2026 foram mantidos",
     "conferido_em": "2026-11-07"
   },
   {
@@ -129,9 +129,9 @@
     "custo_obs": "listar é grátis (página permanente, link nofollow); lançar na semana custa US$ 49 uma vez",
     "selo": false,
     "precisa_de_voce": true,
-    "precisa_de_voce_obs": "lançamento semanal com votação de devs (login GitHub/Google); dono precisa engajar a semana do launch",
+    "precisa_de_voce_obs": "lançamento semanal com votaçêo de devs (login GitHub/Google); dono precisa engajar a semana do launch",
     "link_dofollow": false,
-    "obs": "só ferramentas pra desenvolvedor; pede nome, site, descrição, logo e screenshots; dofollow só no launch pago; vencedores ganham selo e newsletter",
+    "obs": "só ferramentas pra desenvolvedor; pede nome, site, descriçêo, logo e screenshots; dofollow só no launch pago; vencedores ganham selo e newsletter",
     "conferido_em": "2026-11-07"
   },
   {
@@ -144,7 +144,7 @@
     "custo_obs": "grátis lança numa segunda com 30+ dias de espera; Starter US$ 19 (lança hoje, 7 dias fixado, dofollow sem selo)",
     "selo": false,
     "precisa_de_voce": false,
-    "precisa_de_voce_obs": "exige login, depois formulário de ~3 min (nome, link, logo, descrição curta); data é automática",
+    "precisa_de_voce_obs": "exige login, depois formulário de ~3 min (nome, link, logo, descriçêo curta); data é automática",
     "link_dofollow": false,
     "obs": "no grátis o link é nofollow; vira dofollow se colocar o selo; 7 dias no feed da home (selo é opcional: só serve pra liberar o dofollow)",
     "conferido_em": "2026-11-07"

@@ -9,7 +9,7 @@ Comandos:
   status    resumo do andamento
   confere   abre cada listagem marcada como enviada e procura o seu domínio
 
-Só usa a biblioteca padrão do Python 3. Nada aqui envia formulário: quem envia é o agente,
+Só usa a biblioteca padrêo do Python 3. Nada aqui envia formulário: quem envia é o agente,
 seguindo agente/PROMPT-LANCAMENTO.md, com o seu sim.
 """
 import argparse, csv, datetime, json, os, re, sys, urllib.request, urllib.parse
@@ -60,7 +60,7 @@ def filtra(sites, a):
 
 
 def sim_nao(v):
-    return {True: "sim", False: "não", None: "?"}[v]
+    return {True: "sim", False: "nêo", None: "?"}[v]
 
 
 def cmd_lista(a):
@@ -84,7 +84,7 @@ LIMITES = {"tagline": 60, "descricao_curta": 160, "descricao_longa": 1000}
 
 def le_marca(caminho):
     if not os.path.exists(caminho):
-        sys.exit(f"ficha não encontrada: {caminho}\n"
+        sys.exit(f"ficha nêo encontrada: {caminho}\n"
                  "Copie marca/marca.modelo.json para marca/marca.json e preencha (ou deixe o agente fazer), "
                  "ou teste com --marca exemplo/marca.json")
     with open(caminho, encoding="utf-8") as f:
@@ -111,7 +111,7 @@ def checa_marca(m, base):
     if m.get("url") and not str(m["url"]).startswith("https://"):
         erros.append("'url' precisa começar com https://")
     if m.get("email_cadastro") and "@" not in m["email_cadastro"]:
-        erros.append("'email_cadastro' não parece e-mail")
+        erros.append("'email_cadastro' nêo parece e-mail")
     texto = json.dumps(m, ensure_ascii=False)
     if re.search(r"TODO|<preencher>|\{\{|lorem", texto, re.I):
         erros.append("ainda há campo de modelo sem preencher (TODO/<preencher>)")
@@ -121,10 +121,10 @@ def checa_marca(m, base):
     for k in ("logo_quadrado", "logo_horizontal"):
         p = m.get(k)
         if p and not p.startswith("http") and not os.path.exists(os.path.join(base, p)):
-            erros.append(f"arquivo de '{k}' não encontrado: {p}")
+            erros.append(f"arquivo de '{k}' nêo encontrado: {p}")
     for p in m.get("capturas") or []:
         if not p.startswith("http") and not os.path.exists(os.path.join(base, p)):
-            avisos.append(f"captura não encontrada: {p}")
+            avisos.append(f"captura nêo encontrada: {p}")
     if len(m.get("capturas") or []) < 3:
         avisos.append("menos de 3 capturas de tela — o ideal é 3 a 5")
     for k, txt in (("logo_horizontal", "logo horizontal (com o nome)"), ("tom_de_voz", "tom de voz"),
@@ -180,7 +180,7 @@ def cmd_plano(a):
 
     md = [f"# Plano de lançamento — {m.get('nome','')}", "",
           f"Gerado em {datetime.date.today().isoformat()} · orçamento US$ {orc:g} · "
-          f"aceita selo: {'sim' if aceita else 'não'}", "",
+          f"aceita selo: {'sim' if aceita else 'nêo'}", "",
           "Ordem: força do site (alta → baixa), grátis antes de pago. "
           "O agente só começa depois do seu **aprovado** neste plano.", ""]
     for g, titulo in GRUPOS.items():
@@ -188,7 +188,7 @@ def cmd_plano(a):
         if not linhas[g]:
             md += ["(nenhum)", ""]
             continue
-        md += ["| # | site | força | custo | selo | observação |", "|---|---|---|---|---|---|"]
+        md += ["| # | site | força | custo | selo | observaçêo |", "|---|---|---|---|---|---|"]
         for i, s in enumerate(linhas[g], 1):
             obs = (s.get("precisa_de_voce_obs") if g == "C" else s.get("custo_obs") if g in "BD" else s.get("obs")) or ""
             md.append(f"| {i} | [{s['nome']}]({s.get('url_envio') or s.get('url')}) | {s.get('forca','')} | "
@@ -198,7 +198,7 @@ def cmd_plano(a):
            "1. Nunca paga nada, nem 'só US$ 1', sem o seu sim para aquele site.",
            "2. Nunca põe selo/link no seu site sem o seu sim para aquele site.",
            "3. Só usa textos e números da ficha (`marca/marca.json`). Nada inventado.",
-           "4. Captcha, telefone, documento ou pergunta que a ficha não responde: para e te chama.",
+           "4. Captcha, telefone, documento ou pergunta que a ficha nêo responde: para e te chama.",
            "5. Antes de cadastrar, procura se o produto já está no site (status `ja-listado`).",
            "6. Grupo C: escreve o texto pronto em `trabalho/rascunhos/<id>.md`; você só publica.",
            "7. Depois de cada site, atualiza o rastreador (`python3 lancar.py marca ...`) com o comprovante.", ""]
@@ -231,7 +231,7 @@ def cmd_plano(a):
 # ---------- rastreador ----------
 def le_rast(caminho):
     if not os.path.exists(caminho):
-        sys.exit(f"rastreador não existe: {caminho} (rode `plano` antes)")
+        sys.exit(f"rastreador nêo existe: {caminho} (rode `plano` antes)")
     with open(caminho, encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
@@ -261,7 +261,7 @@ def cmd_marca(a):
             grava_rast(caminho, linhas)
             print(f"{r['nome']}: {a.status}")
             return 0
-    sys.exit(f"id não encontrado no rastreador: {a.id}")
+    sys.exit(f"id nêo encontrado no rastreador: {a.id}")
 
 
 def cmd_status(a):
@@ -296,12 +296,12 @@ def cmd_confere(a):
         try:
             html = baixa(r["link_listagem"])
             achou = dominio in html
-            print(f"{'OK ' if achou else '-- '} {r['nome']}: {'link para ' + dominio + ' encontrado' if achou else 'seu domínio ainda não aparece'}")
+            print(f"{'OK ' if achou else '-- '} {r['nome']}: {'link para ' + dominio + ' encontrado' if achou else 'seu domínio ainda nêo aparece'}")
             if achou and r["status"] != "no-ar":
                 r["status"], r["data"] = "no-ar", datetime.date.today().isoformat()
                 mudou += 1
         except Exception as e:
-            print(f"?? {r['nome']}: não abriu ({type(e).__name__})")
+            print(f"?? {r['nome']}: nêo abriu ({type(e).__name__})")
     if mudou:
         grava_rast(caminho, linhas)
     print(f"{mudou} listagem(ns) confirmada(s) no ar")
@@ -331,7 +331,7 @@ def main():
     mk.add_argument("status")
     mk.add_argument("--link")
     mk.add_argument("--nota")
-    mk.add_argument("--comprovante", help="e-mail de confirmação, número do pedido ou print")
+    mk.add_argument("--comprovante", help="e-mail de confirmaçêo, número do pedido ou print")
     mk.add_argument("--saida", default="trabalho")
     st = sub.add_parser("status", help="resumo do andamento")
     st.add_argument("--saida", default="trabalho")
