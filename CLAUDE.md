@@ -16,3 +16,5 @@ Quando o Nei corrigir algo ou você pegar um erro seu: antes de continuar, escre
 Lessons abaixo.
 
 ## Lessons
+- Ao substituir a base do Pages em README/HTML, não incluir barra final no replace (base + '/guia/' gera '//'): checar com grep por '//' antes do commit. (01/12/2026)
+- No Windows, linhas de HTML gerado podem terminar com '\r': usar rstrip('\r') antes de regex ancorada com $, senão o replace falha silenciosamente. (01/12/2026)
