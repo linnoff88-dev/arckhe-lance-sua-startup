@@ -1,6 +1,6 @@
 # Lance sua Startup — seu produto em 59 sites de lançamento
 
-[![Lance sua Startup](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-lance-sua-startup/guia/)
+[![Lance sua Startup](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-lance-sua-startup/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -76,4 +76,4 @@ python3 scripts/junta_sites.py
 
 ## Licença
 
-MIT. Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-lance-sua-startup).
+MIT. Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-lance-sua-startup/guia/index.html).
