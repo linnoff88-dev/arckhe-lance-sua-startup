@@ -1,6 +1,6 @@
 # Lance sua Startup — tu producto en 59 sitios de lanzamiento
 
-[![Lance sua Startup](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Lance sua Startup](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-lance-sua-startup/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ Claude Code con la extensión de Chrome y un correo solo para los registros.
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso + tabla con filtros): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso + tabla con filtros): **https://linnoff88-dev.github.io/arckhe-lance-sua-startup/guia/es/**
 
 ## Qué trae el kit
 
@@ -46,7 +46,7 @@ Con presupuesto 0 y sin sello (la ficha de ejemplo), el plan hoy queda: **A = 22
 
 | # | Paso | Comando | Quién |
 |---|---|---|---|
-| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/lance-sua-startup && cd lance-sua-startup` | 🧠 tú |
+| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/arckhe-lance-sua-startup && cd lance-sua-startup` | 🧠 tú |
 | 2 | Ver los sitios y filtros | `python3 lancar.py lista --agente --gratis` | ⚙️ script |
 | 3 | Probar con el ejemplo | `python3 lancar.py plano --marca exemplo/marca.json --saida exemplo/trabalho` | ⚙️ script |
 | 4 | Preparar correo de registro, logo y capturas en `marca/` (ej.: `marca/logo-512.png`, `marca/captura-1.png`) | — | 🧠 tú |

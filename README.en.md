@@ -1,6 +1,6 @@
 # Launch your Startup — your product on 59 launch sites
 
-[![Launch your Startup](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Launch your Startup](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-lance-sua-startup/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ Python 3, Claude Code with the Chrome extension, and an email address just for s
 
 ## 📖 How to use
 
-Full guide (landing + step by step + table with filters): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (landing + step by step + table with filters): **https://linnoff88-dev.github.io/arckhe-lance-sua-startup/guia/en/**
 
 ## What's in the kit
 
@@ -45,7 +45,7 @@ With a budget of 0 and no badges (the example sheet), the plan today comes out a
 
 | # | Step | Command | Who |
 |---|---|---|---|
-| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/lance-sua-startup && cd lance-sua-startup` | 🧠 you |
+| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/arckhe-lance-sua-startup && cd lance-sua-startup` | 🧠 you |
 | 2 | See the sites and filters | `python3 lancar.py lista --agente --gratis` | ⚙️ script |
 | 3 | Test with the example | `python3 lancar.py plano --marca exemplo/marca.json --saida exemplo/trabalho` | ⚙️ script |
 | 4 | Prepare the sign-up email, logo and screenshots in `marca/` (e.g. `marca/logo-512.png`, `marca/captura-1.png`) | — | 🧠 you |
