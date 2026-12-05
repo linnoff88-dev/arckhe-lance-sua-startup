@@ -1,6 +1,6 @@
 # Launch your Startup — your product on 59 launch sites
 
-[![Launch your Startup](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-lance-sua-startup/guia/en/)
+[![Launch your Startup](https://linnoff88-dev.github.io/arckhe-lance-sua-startup/guia/)](https://linnoff88-dev.github.io/arckhe-lance-sua-startup/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
